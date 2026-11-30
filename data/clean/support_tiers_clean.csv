@@ -1,0 +1,17 @@
+support_tier,plant,price_at_cod_bn,required_revenue_per_mwh,tier_order,technology,site,capacity_gw,price_at_cod_per_gw_bn
+No federal support,LLWR brownfield,22.6,301,0,LLWR,Brownfield,1.0,22.6
+Federal ITC only,LLWR brownfield,22.6,261,1,LLWR,Brownfield,1.0,22.6
+Federal ITC + debt,LLWR brownfield,19.4,183,2,LLWR,Brownfield,1.0,19.4
+Base case,LLWR brownfield,15.4,132,3,LLWR,Brownfield,1.0,15.4
+No federal support,LLWR greenfield,31.2,408,0,LLWR,Greenfield,1.0,31.2
+Federal ITC only,LLWR greenfield,31.2,364,1,LLWR,Greenfield,1.0,31.2
+Federal ITC + debt,LLWR greenfield,25.8,252,2,LLWR,Greenfield,1.0,25.8
+Base case,LLWR greenfield,18.7,160,3,LLWR,Greenfield,1.0,18.7
+No federal support,SMR brownfield,9.9,499,0,SMR,Brownfield,0.25,39.6
+Federal ITC only,SMR brownfield,9.9,437,1,SMR,Brownfield,0.25,39.6
+Federal ITC + debt,SMR brownfield,8.3,309,2,SMR,Brownfield,0.25,33.2
+Base case,SMR brownfield,6.2,192,3,SMR,Brownfield,0.25,24.8
+No federal support,SMR greenfield,13.8,700,0,SMR,Greenfield,0.25,55.2
+Federal ITC only,SMR greenfield,13.8,635,1,SMR,Greenfield,0.25,55.2
+Federal ITC + debt,SMR greenfield,11.4,452,2,SMR,Greenfield,0.25,45.6
+Base case,SMR greenfield,7.3,238,3,SMR,Greenfield,0.25,29.2

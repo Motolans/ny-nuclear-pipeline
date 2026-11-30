@@ -1,0 +1,7 @@
+pipeline,price_at_cod_bn,pv_public_support_bn,gw_2040,gw_2045,gw_2050,pipeline_id,n_llwr,n_smr,nameplate_gw,pv_per_gw_nameplate_bn,cod_per_gw_nameplate_bn
+Single Pipeline 5 LLWRs,66.9,19.0,2,5.0,5.0,P-1a,5,0,5.0,3.8,13.38
+Single Pipeline 20 SMRs,77.8,19.8,1,2.0,4.0,P-1b,0,20,5.0,3.96,15.56
+Multiple in Parallel 2 LLWRs and 12 SMRs,83.2,23.9,3,4.0,5.0,P-2,2,12,5.0,4.78,16.64
+Multiple Sequential Pipelines 5 LLWRs,68.7,20.1,2,4.0,5.0,P-3a,5,0,5.0,4.02,13.74
+Multiple Sequential Pipelines 2 LLWRs and 12 Low Cost SMRs,60.0,15.4,2,2.75,4.5,P-3b,2,12,5.0,3.08,12.0
+"Project by Project Procurements, 2 LLWRs and 12 SMRs (Significant SMR Activity Outside NY)",80.7,23.5,2,4.0,5.0,P-4,2,12,5.0,4.7,16.14

@@ -1,0 +1,7 @@
+Pipeline,Price at COD $B,PV Public Support $B,GWs by 2040,GWs by 2045,GWs by 2050
+Single Pipeline 5 LLWRs,66.9,19,2,5,5
+Single Pipeline 20 SMRs,77.8,19.8,1,2,4
+Multiple in Parallel 2 LLWRs and 12 SMRs,83.2,23.9,3,4,5
+Multiple Sequential Pipelines 5 LLWRs,68.7,20.1,2,4,5
+Multiple Sequential Pipelines 2 LLWRs and 12 Low Cost SMRs,60,15.4,2,2.75,4.5
+"Project by Project Procurements, 2 LLWRs and 12 SMRs (Significant SMR Activity Outside NY)",80.7,23.5,2,4,5

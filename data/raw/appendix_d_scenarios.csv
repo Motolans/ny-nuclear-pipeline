@@ -1,0 +1,37 @@
+Scenario,Technology,Policy Support,Site,Price at COD $B,Revenue Level $/MWh,PV Grant $B,PV ANZECs $B,PV Total $B,PI Debt $B,PI Grant $B,PI State Equity $B,PI Private Equity $B
+S-B,LLWR,Base Case,Greenfield,$18.70,160,,5.97,5.97,9.91,,,2.86
+S-1,LLWR,40% State,Greenfield,17.3,143,,4.96,4.96,9.53,,1.22,2.02
+S-2,LLWR,40% Grant,Greenfield,15.3,127,1.2,3.97,5.17,7.84,1.9,,3.02
+S-3,LLWR,80% State,Greenfield,15.9,131,,4.24,4.24,8.29,,3.43,1.04
+S-4,LLWR,Capped ANZEC,Greenfield,12.2,100,2.34,2.34,4.68,5.2,3.56,1.53,2.48
+S-5,LLWR,Pre-FID Grant,Greenfield,17.7,147,0.17,5.19,5.36,9.91,0.19,,2.66
+S-6,LLWR,Pre-FID Grant + Eq,Greenfield,16.6,137,0.17,4.61,4.78,8.92,0.19,1.39,2.26
+S-7,LLWR,PRDC,Greenfield,12.6,104,2.94,2.57,5.51,7.22,,,5.55
+S-8,LLWR,State Equity in Ops,Greenfield,17.3,139,,4.69,4.69,9.06,,1.41,2.3
+S-B,LLWR,Base Case,Brownfield,$15.40,132,,4.71,4.71,8.63,,,2.77
+S-1,LLWR,40% State,Brownfield,14.5,124,,4.19,4.19,7.81,,1.34,2.24
+S-2,LLWR,40% Grant,Brownfield,12.6,107,1.36,3.09,4.45,6.13,2.02,,3.24
+S-3,LLWR,80% State,Brownfield,13.6,116,,3.68,3.68,7.03,,3.31,1.06
+S-4,LLWR,Capped ANZEC,Brownfield,11.7,100,1.44,2.6,4.04,5.4,2.02,1.5,2.47
+S-5,LLWR,Pre-FID Grant,Brownfield,14.6,124,0.21,4.23,4.44,7.87,0.23,,3.29
+S-6,LLWR,Pre-FID Grant + Eq,Brownfield,13.9,119,0.21,3.86,4.07,7.3,0.23,1.45,2.4
+S-7,LLWR,PRDC,Brownfield,11.4,97,2.3,2.4,4.7,6.29,,,5.11
+S-8,LLWR,State Equity in Ops,Brownfield,14.5,120,,3.93,3.93,7.41,,1.51,2.49
+S-B,SMR,Base Case,Greenfield,$7.30,238,,2.68,2.68,3.61,,,1.06
+S-1,SMR,40% State,Greenfield,6.7,204,,2.16,2.16,3.61,,0.39,0.67
+S-2,SMR,40% Grant,Greenfield,6.1,181,0.33,1.81,2.14,3.33,0.51,,0.83
+S-3,SMR,80% State,Greenfield,6,177,,1.76,1.76,3.25,,1.08,0.34
+S-4,SMR,Capped ANZEC,Greenfield,3.8,100,1.36,0.59,1.95,1.35,2.08,0.46,0.77
+S-5,SMR,Pre-FID Grant,Greenfield,6.8,213,0.07,2.29,2.36,3.61,0.08,,0.98
+S-6,SMR,Pre-FID Grant + Eq,Greenfield,6.3,188,0.07,1.92,1.99,3.53,0.08,0.39,0.66
+S-7,SMR,PRDC,Greenfield,4.8,135,1.11,1.12,2.23,2.82,,,1.85
+S-8,SMR,State Equity in Ops,Greenfield,6.7,196,,2.03,2.03,3.61,,0.39,0.67
+S-B,SMR,Base Case,Brownfield,$6.20,192,,2.18,2.18,3.32,,,1.02
+S-1,SMR,40% State,Brownfield,5.7,172,,1.85,1.85,3.2,,0.42,0.72
+S-2,SMR,40% Grant,Brownfield,5.1,149,0.44,1.48,1.92,2.62,0.65,,1.06
+S-3,SMR,80% State,Brownfield,5.3,157,,1.61,1.61,2.83,,1.13,0.38
+S-4,SMR,Capped ANZEC,Brownfield,3.6,100,1.13,0.65,1.78,1.4,1.62,0.49,0.83
+S-5,SMR,Pre-FID Grant,Brownfield,5.8,173,0.09,1.86,1.95,3.22,0.09,,1.02
+S-6,SMR,Pre-FID Grant + Eq,Brownfield,5.5,162,0.09,1.68,1.77,2.94,0.09,0.48,0.82
+S-7,SMR,PRDC,Brownfield,4.4,127,0.91,1.1,2.01,2.52,,,1.82
+S-8,SMR,State Equity in Ops,Brownfield,5.7,166,,1.76,1.76,3.06,,0.47,0.81

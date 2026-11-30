@@ -1,0 +1,23 @@
+valuewhere_in_postsourcelocation_in_sourcetypeverifieddate_checkednotes
+$74.40/MWhPara 1NYISO press release on rising prices white paperPress release textquotedyes2026-10-22White paper itself not opened; cite the press release
+$301-$700/MWhPara 1Appendix D support-tier tableSupport-tier table (S-R0)copiedpartly2026-11-30Tier file was reconstructed from an earlier session; re-check against the original table. S-R0 excludes federal and state support per Appendix D text; Table D-1 header says No Federal Support
+$22.6-$31.2BPara 3Appendix D support-tier tableS-R0 rowcopiedpartly2026-11-30Same caveat as above
+$9.9-$13.8B (250 MW)Para 3Appendix D support-tier tableS-R0 rowcopiedpartly2026-11-30Per GW: $39.6-$55.2B (calculated)
+qualitativeChart noteOptions PaperITC received at COD at the latestparaphraseyes2026-10-22Also visible in data: ITC-only COD equals no-support COD in all four plants (build.py check)
+$132-$238/MWhPara 5Appendix D scenario table (S-B rows)S-B rowscopiedyes2026-11-30Matches support-tier table (build.py check)
+1.8x-3.2xPara 5calculated: 132/74.40 and 238/74.40n/acalculatedyes2026-11-30
+ANZECs plus partial cost overrun guarantee (with federal ITC and EDF debt)Para 5Appendix DD-13 per summaryparaphrasepartly2026-11-30Verify page; summary said the ITC is not listed in the base-case definition itself
+100 in all four plant casesPara 5Appendix D scenario table (S-4)S-4 rowscopiedyes2026-11-30Behaves as a design target; do not describe as a market result
+1.62x-1.85x (SMR higher in all 18 scenario-site pairs)SMR sectioncalculated from scenario table: PV total / capacityscenarios_clean.csvcalculatedyes2026-11-30Capacities (1 GW, 250 MW) come from table labels. State support only; excludes ITC and federal debt
+LLWR $5.97B/$4.71B; SMR $10.72B/$8.72B (greenfield/brownfield)SMR sectioncalculatedscenarios_clean.csvcalculatedyes2026-11-30
+$15.4-$23.9B (NPV)Part 3Options Paper sec. 2.3 and Appendix D pipeline tablePipeline tablecopiedyes2026-11-30build.py check confirms min and max
+$15.4BPart 3Options Paper, technology-choice discussionprinted p. 50quotedyes2026-10-27
+2053 vs 2045Part 3Options Paper, technology-choice discussionprinted pp. 49-50quotedyes2026-10-27Paper says SMR date depends on sequencing
+3.80, 3.96, 4.78, 4.02, 3.08, 4.70Part 3calculated: PV / 5 GWpipelines_clean.csvcalculatedpartly2026-11-30Depends on D2 (PV covers all units). Verify D-18
+19.0 = 5.97+3.52+3.22+3.39+2.89Part 3Appendix DD-18 to D-27 per summaryparaphrasepartly2026-11-30Check against the PDF before relying on the unit values
+definitionScenario notesAppendix DD-13 to D-14 per summaryparaphrasepartly2026-11-30Consistent with roughly 38% in the base table
+7.62% nominal societal, discounted to 2026, then 2025$NotesAppendix DD-6 to D-7paraphraseyes2026-11-30Earlier confirmed by Zed from the PDF; summary agrees
+advanced reactors that produce electricity of up to 300 MW(e) per moduleSMR sectionIAEASMR topic pagequotedyes2026-10-27
+Nov 18, 2026Part 3Yonkers Times, WBNGnews coveragereportedpartly2026-11-30Confirm date on the docket
+Jan 13, 2027, 12:00 p.m. ETPart 3 closeYonkers Timesnews coveragereportedpartly2026-11-30Confirm on NYSERDA site
+beginning of the 2030sChart noteOptions Papertechnology-choice discussionquotedyes2026-10-22ITC rate not in text read; in Appendix C

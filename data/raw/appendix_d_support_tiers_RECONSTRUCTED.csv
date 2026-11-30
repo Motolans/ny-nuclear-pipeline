@@ -1,0 +1,17 @@
+Support tier,Plant,Price at COD $B,Revenue Level $/MWh
+No federal support,LLWR greenfield,31.2,408
+No federal support,LLWR brownfield,22.6,301
+No federal support,SMR greenfield,13.8,700
+No federal support,SMR brownfield,9.9,499
+Federal ITC only,LLWR greenfield,31.2,364
+Federal ITC only,LLWR brownfield,22.6,261
+Federal ITC only,SMR greenfield,13.8,635
+Federal ITC only,SMR brownfield,9.9,437
+Federal ITC + debt,LLWR greenfield,25.8,252
+Federal ITC + debt,LLWR brownfield,19.4,183
+Federal ITC + debt,SMR greenfield,11.4,452
+Federal ITC + debt,SMR brownfield,8.3,309
+Base case,LLWR greenfield,18.7,160
+Base case,LLWR brownfield,15.4,132
+Base case,SMR greenfield,7.3,238
+Base case,SMR brownfield,6.2,192
